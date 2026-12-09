@@ -6,7 +6,7 @@
 repos:
   # Python code formatting
   - repo: https://github.com/psf/black
-    rev: 258e7dbf348bc23cb70b8cdf693481c04634ebcc  # frozen: 26.10.1
+    rev: d90b523343f036139c25bec90a5f3cc13945b33f  # frozen: 26.12.0
     hooks:
       - id: black
         language_version: python3
@@ -21,7 +21,7 @@ repos:
 
   # Python linting
   - repo: https://github.com/PyCQA/flake8
-    rev: 7eccf20b526fe4f2230bf9afeeef2fc9f97faf8d  # frozen: 7.4.1
+    rev: 1c7fec1973ed3a7c192dbe1e96906fbbd1dbe49e  # frozen: 7.5.0
     hooks:
       - id: flake8
         args: ['--max-line-length=100', '--extend-ignore=E203,W503']
@@ -71,7 +71,7 @@ repos:
 
   # Terraform: tflint + terraform-docs (regenerates module READMEs in place)
   - repo: https://github.com/antonbabenko/pre-commit-terraform
-    rev: 443ffdff1cc1663b701ae73e7459029fe883455a  # frozen: v1.109.3
+    rev: dffa0ea7d094c199ffff7baa428deaf423d1a700  # frozen: v1.109.6
     hooks:
       - id: terraform_tflint
         args:
@@ -88,7 +88,7 @@ repos:
 
   # Terraform security scan (pip-installed by pre-commit, no local binary needed)
   - repo: https://github.com/bridgecrewio/checkov
-    rev: dfeb34b2d52a269bb417b4d4f7854a16bef06629  # frozen: 3.3.30
+    rev: e03636b3ef721791280ce0770f501e76785f0d08  # frozen: 3.4.14
     hooks:
       - id: checkov
         entry: checkov -d terraform --config-file .checkov.yaml --compact --quiet
